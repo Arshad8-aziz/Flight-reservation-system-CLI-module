@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Routine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .header {
+            background-color: #4b5563;
+            color: #e5e7eb;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        .routine-section {
+            padding: 1.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+        th, td {
+            padding: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+            text-align: left;
+        }
+        th {
+            background-color: #f9fafb;
+            font-weight: 600;
+            color: #4b5563;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        td.activity {
+            border-left: 4px solid transparent;
+        }
+        /* Custom colors for activities */
+        .trading { border-left-color: #3b82f6; } /* blue */
+        .tech { border-left-color: #6366f1; }    /* indigo */
+        .workout { border-left-color: #f97316; }   /* orange */
+        .college { border-left-color: #a855f7; }   /* purple */
+        .travel { border-left-color: #94a3b8; }    /* slate */
+        .general { border-left-color: #60a5fa; }   /* light blue */
+        .sleep { border-left-color: #ef4444; }     /* red */
+
+        @media print {
+            body {
+                background-color: #fff;
+                margin: 0;
+            }
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+                margin: 0;
+            }
+            .header {
+                background-color: #e5e7eb;
+                color: #1f2937;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="text-3xl font-bold">My Weekly Routine</h1>
+            <p class="mt-2 text-sm font-light">A visual overview for productivity.</p>
+        </div>
+
+        <div class="routine-section">
+            <h2 class="text-2xl font-bold mb-4">Monday – Saturday</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Activity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>05:30</td>
+                        <td class="activity general">Wake up</td>
+                    </tr>
+                    <tr>
+                        <td>05:40–06:10</td>
+                        <td class="activity workout">Morning workout</td>
+                    </tr>
+                    <tr>
+                        <td>06:10–06:30</td>
+                        <td class="activity general">Quick fresh up + light breakfast</td>
+                    </tr>
+                    <tr>
+                        <td>06:30–07:00</td>
+                        <td class="activity trading">Trading session</td>
+                    </tr>
+                    <tr>
+                        <td>07:00–07:15</td>
+                        <td class="activity tech">Quick Technical Skill Touch</td>
+                    </tr>
+                    <tr>
+                        <td>07:15–07:50</td>
+                        <td class="activity general">Get ready for college</td>
+                    </tr>
+                    <tr>
+                        <td>08:00–09:00</td>
+                        <td class="activity travel">Travel to college</td>
+                    </tr>
+                    <tr>
+                        <td>09:00–17:00</td>
+                        <td class="activity college">College</td>
+                    </tr>
+                    <tr>
+                        <td>17:00–18:00</td>
+                        <td class="activity travel">Travel back to PG</td>
+                    </tr>
+                    <tr>
+                        <td>17:15–18:15</td>
+                        <td class="activity workout">Workout / Gym</td>
+                    </tr>
+                    <tr>
+                        <td>18:30–20:30</td>
+                        <td class="activity tech">Python class</td>
+                    </tr>
+                    <tr>
+                        <td>20:30–21:00</td>
+                        <td class="activity general">Dinner + short walk</td>
+                    </tr>
+                    <tr>
+                        <td>21:00–22:00</td>
+                        <td class="activity trading">Trading</td>
+                    </tr>
+                    <tr>
+                        <td>22:00–23:00</td>
+                        <td class="activity tech">Technical skills</td>
+                    </tr>
+                    <tr>
+                        <td>23:00–23:20</td>
+                        <td class="activity general">Light journaling / plan next day</td>
+                    </tr>
+                    <tr>
+                        <td>23:30</td>
+                        <td class="activity sleep">Sleep</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="routine-section">
+            <h2 class="text-2xl font-bold mb-4">Sunday Hustle</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Activity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>05:30</td>
+                        <td class="activity general">Wake up</td>
+                    </tr>
+                    <tr>
+                        <td>05:40–06:10</td>
+                        <td class="activity workout">Workout (stretch + strength)</td>
+                    </tr>
+                    <tr>
+                        <td>06:10–06:30</td>
+                        <td class="activity general">Breakfast</td>
+                    </tr>
+                    <tr>
+                        <td>06:30–08:30</td>
+                        <td class="activity trading">Trading Deep Work</td>
+                    </tr>
+                    <tr>
+                        <td>08:30–09:00</td>
+                        <td class="activity general">Break / tea/snack</td>
+                    </tr>
+                    <tr>
+                        <td>09:00–11:00</td>
+                        <td class="activity tech">Technical Skills (Python/AI)</td>
+                    </tr>
+                    <tr>
+                        <td>11:00–12:00</td>
+                        <td class="activity trading">Trading Review</td>
+                    </tr>
+                    <tr>
+                        <td>12:00–13:00</td>
+                        <td class="activity general">Lunch + rest</td>
+                    </tr>
+                    <tr>
+                        <td>13:00–15:00</td>
+                        <td class="activity tech">Technical Deep Work</td>
+                    </tr>
+                    <tr>
+                        <td>15:00–15:30</td>
+                        <td class="activity general">Break / light snack / walk</td>
+                    </tr>
+                    <tr>
+                        <td>15:30–17:30</td>
+                        <td class="activity trading">Trading Simulation</td>
+                    </tr>
+                    <tr>
+                        <td>17:30–18:00</td>
+                        <td class="activity workout">Evening workout</td>
+                    </tr>
+                    <tr>
+                        <td>18:00–19:30</td>
+                        <td class="activity tech">Technical Practice</td>
+                    </tr>
+                    <tr>
+                        <td>19:30–20:00</td>
+                        <td class="activity general">Dinner</td>
+                    </tr>
+                    <tr>
+                        <td>20:00–21:00</td>
+                        <td class="activity trading">Trading Weekly Reflection</td>
+                    </tr>
+                    <tr>
+                        <td>21:00–22:00</td>
+                        <td class="activity tech">Technical Recap</td>
+                    </tr>
+                    <tr>
+                        <td>22:00–23:00</td>
+                        <td class="activity general">Light reading / journaling / plan next week</td>
+                    </tr>
+                    <tr>
+                        <td>23:30</td>
+                        <td class="activity sleep">Sleep</td>
+                    </tr>

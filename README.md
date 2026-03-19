@@ -1,0 +1,1 @@
+This is just a CLI project module of how a flight reservation system works.
